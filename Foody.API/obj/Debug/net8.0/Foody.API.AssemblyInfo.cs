@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Foody.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b0ca6ceff232fa6f658cc8a492fbdfcdc38aa810")]
 [assembly: System.Reflection.AssemblyProductAttribute("Foody.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Foody.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

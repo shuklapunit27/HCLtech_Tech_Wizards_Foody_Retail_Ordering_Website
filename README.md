@@ -26,6 +26,29 @@ npm install
 npm start                     # serves on http://localhost:4200
 ```
 
+---
+
+## 📸 User Interface Showcase
+
+Experience the clean, high-contrast Blinkit-inspired UX.
+
+| 🔐 Login & Role Selection | 🛒 Customer Catalog (Signals Search) |
+|:---:|:---:|
+| <img src="Screenshots/one.png" width="400"> | <img src="Screenshots/two.png" width="400"> |
+| *Secure JWT Authentication* | *Real-time category filtering & search* |
+
+| 📦 Product Details & Variants | 💳 Responsive Checkout Flow |
+|:---:|:---:|
+| <img src="Screenshots/three.png" width="400"> | <img src="Screenshots/four.png" width="400"> |
+| *Standard/Medium size pricing toggle* | *Address validation & order summary* |
+
+| 🛠️ Admin Inventory Dashboard |
+|:---:|
+| <img src="Screenshots/five.png" width="600"> |
+| *Full CRUD operations for Catalog management* |
+
+---
+
 ### Default Credentials
 | Role     | Email                    | Password    |
 |----------|--------------------------|-------------|

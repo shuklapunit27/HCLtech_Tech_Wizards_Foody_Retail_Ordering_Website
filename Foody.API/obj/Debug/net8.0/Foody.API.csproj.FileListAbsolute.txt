@@ -114,3 +114,4 @@ D:\Hackathon\Foody.API\obj\Debug\net8.0\refint\Foody.API.dll
 D:\Hackathon\Foody.API\obj\Debug\net8.0\Foody.API.pdb
 D:\Hackathon\Foody.API\obj\Debug\net8.0\Foody.API.genruntimeconfig.cache
 D:\Hackathon\Foody.API\obj\Debug\net8.0\ref\Foody.API.dll
+D:\Hackathon\Foody.API\obj\Debug\net8.0\Foody.API.sourcelink.json
