@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --blinkit-green: #0c831f;
+  --bs-font-sans-serif: 'Inter', sans-serif;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #ffffff !important;
+  margin: 0;
+}
+
+/* Override Bootstrap bg-light to white everywhere */
+.bg-light {
+  background-color: #ffffff !important;
+}
+
+/* Primary buttons = Blinkit Green */
+.btn-primary {
+  background-color: #0c831f !important;
+  border-color: #0c831f !important;
+  color: #fff !important;
+}
+.btn-primary:hover {
+  background-color: #0a6e1a !important;
+  border-color: #0a6e1a !important;
+}
+
+.btn-outline-primary {
+  color: #0c831f !important;
+  border-color: #0c831f !important;
+}
+.btn-outline-primary:hover {
+  background-color: #0c831f !important;
+  color: #fff !important;
+}
+
+/* Text-primary = Blinkit Green */
+.text-primary {
+  color: #0c831f !important;
+}
+
+/* Border-primary */
+.border-primary {
+  border-color: #0c831f !important;
+}
+
+/* Success stays green too */
+.btn-success {
+  background-color: #0c831f !important;
+  border-color: #0c831f !important;
+}
+
+/* Card styling */
+.blinkit-card {
+  border-radius: 12px;
+  transition: box-shadow 0.2s ease;
+}
+.blinkit-card:hover {
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* Smooth dropdown */
+.dropdown-menu {
+  border: 1px solid #e9ecef;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
